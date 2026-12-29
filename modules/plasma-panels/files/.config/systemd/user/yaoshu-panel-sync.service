@@ -1,0 +1,8 @@
+[Unit]
+Description=Synchronize YaoShu taskbars and wallpapers on newly connected monitors
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStartPre=/usr/bin/sleep 1.5
+ExecStart=%h/.local/bin/yaoshu-sync-panels

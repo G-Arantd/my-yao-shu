@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "G-Arantd"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "Discreet Windows 11-style vertical bar to show the Desktop (native KWindowSystem)",
+        "Description[pt_BR]": "Barrinha vertical discreta estilo Windows 11 para mostrar a Área de Trabalho (KWindowSystem nativo)",
+        "Id": "org.yaoshu.showdesktop",
+        "Icon": "user-desktop-symbolic",
+        "License": "MIT",
+        "Name": "YaoShu Show Desktop",
+        "Name[pt_BR]": "Mostrar Área de Trabalho YaoShu",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

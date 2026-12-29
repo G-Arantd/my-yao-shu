@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch KWin monitor topology changes for YaoShu taskbars
+
+[Path]
+PathChanged=%h/.config/kwinoutputconfig.json
+
+[Install]
+WantedBy=plasma-workspace.target

@@ -1,0 +1,8 @@
+.appShellHeader {
+	user-select: none;
+}
+
+.mainContent {
+	height: calc(100dvh - 40px);
+	overflow-y: auto;
+}

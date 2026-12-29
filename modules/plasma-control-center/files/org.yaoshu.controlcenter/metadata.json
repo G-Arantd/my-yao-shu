@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "G-Arantd"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Native Control Center quick panel (Network, Bluetooth, Notifications, Brightness, Audio, Media, and Themes) harmonized with my-yao-shu.",
+        "Description[pt_BR]": "Painel rápido nativo estilo Control Center (Rede, Bluetooth, Notificações, Brilho, Áudio, Mídia e Temas) harmonizado com o my-yao-shu.",
+        "EnabledByDefault": true,
+        "Icon": "configure",
+        "Id": "org.yaoshu.controlcenter",
+        "License": "MIT",
+        "Name": "YaoShu Control Center",
+        "Name[pt_BR]": "Central de Controle YaoShu",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

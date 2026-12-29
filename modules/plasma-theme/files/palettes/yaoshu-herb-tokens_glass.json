@@ -1,0 +1,22 @@
+{
+  "project": "my-yao-shu",
+  "name": "Herb",
+  "surfaceMode": "glass",
+  "surfaceOpacity": 0.75,
+  "tokens": {
+    "bg_canvas": "#113C13",
+    "surface": "#182118",
+    "footer_bg": "#0C1F0D",
+    "accent": "#3D683B",
+    "accent_hover": "#60875E",
+    "accent_border": "#ACDAA9",
+    "tile": "#CAFFC7",
+    "border": "#A8FFA3",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#D8FFD6",
+    "text_muted": "#91D38D",
+    "text_on_accent": "#DBFFED",
+    "ok": "#75CC97",
+    "danger": "#F38BA8"
+  }
+}

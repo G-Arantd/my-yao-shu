@@ -1,0 +1,22 @@
+{
+  "project": "my-yao-shu",
+  "name": "Poison",
+  "surfaceMode": "solid",
+  "surfaceOpacity": 1,
+  "tokens": {
+    "bg_canvas": "#110D1C",
+    "surface": "#1F1B29",
+    "footer_bg": "#241D35",
+    "accent": "#785AC4",
+    "accent_hover": "#7F6DB0",
+    "accent_border": "#B294FF",
+    "tile": "#7B6AA9",
+    "border": "#CFBDFF",
+    "text_primary": "#F6F2FF",
+    "text_secondary": "#E1D0FB",
+    "text_muted": "#9B7CCB",
+    "text_on_accent": "#E1D0FB",
+    "ok": "#A6E3A1",
+    "danger": "#F38BA8"
+  }
+}

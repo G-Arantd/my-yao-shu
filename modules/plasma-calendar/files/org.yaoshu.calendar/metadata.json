@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "G-Arantd"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "Compact taskbar clock and YaoShu themed popup calendar with Days -> Years -> Months navigation",
+        "Description[pt_BR]": "Relógio compacto na barra de tarefas e calendário popup temático YaoShu com navegação Dias -> Anos -> Meses",
+        "Icon": "view-calendar",
+        "Id": "org.yaoshu.calendar",
+        "License": "MIT",
+        "Name": "YaoShu Calendar",
+        "Name[pt_BR]": "Calendário YaoShu",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

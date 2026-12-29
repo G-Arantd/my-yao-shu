@@ -1,0 +1,24 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "G-Arantd"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Compact background applications tray for my-yao-shu",
+        "Description[pt_BR]": "Bandeja compacta de aplicativos em segundo plano do my-yao-shu",
+        "FormFactors": [
+            "desktop"
+        ],
+        "Icon": "preferences-desktop-notification",
+        "License": "GPL-2.0-or-later",
+        "Name": "YaoShu System Tray",
+        "Name[pt_BR]": "Bandeja de Apps YaoShu",
+        "Version": "1.0",
+        "Website": "https://github.com/G-Arantd"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-ContainmentType": "CustomEmbedded"
+}

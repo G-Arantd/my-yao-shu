@@ -1,0 +1,22 @@
+{
+  "project": "my-yao-shu",
+  "name": "Jade",
+  "surfaceMode": "solid",
+  "surfaceOpacity": 1,
+  "tokens": {
+    "bg_canvas": "#FFF0F1",
+    "surface": "#FFE0E3",
+    "footer_bg": "#FFD6DB",
+    "accent": "#E37291",
+    "accent_hover": "#E4A3AC",
+    "accent_border": "#8E4851",
+    "tile": "#6F0B18",
+    "border": "#921C2B",
+    "text_primary": "#844851",
+    "text_secondary": "#C86574",
+    "text_muted": "#8B5B62",
+    "text_on_accent": "#FFDBE0",
+    "ok": "#639C7E",
+    "danger": "#CF2049"
+  }
+}
